@@ -1,0 +1,11 @@
+Name,Age,City,Score,Passed
+Alice,23,Delhi,85,True
+Bob,30,Mumbai,78,False
+Charlie,35,Chennai,90,True
+David,40,Kolkata,88,True
+Eva,28,Bangalore,76,False
+Frank,33,Hyderabad,92,True
+Grace,25,Pune,84,True
+Hannah,31,Ahmedabad,79,False
+Ian,29,Jaipur,87,True
+Julia,26,Lucknow,91,True
